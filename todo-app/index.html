@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-check-circle"></i>
+                <h1>To-Do App</h1>
+            </div>
+        </header>
+        
+        <!-- Search Bar -->
+        <div class="search">
+            <input type="text" id="search-input" placeholder="Search tasks...">
+        </div>
+
+        <!-- Add Task Form -->
+        <div class="add-task">
+            <h2>Add New Task</h2>
+            <form id="task-form">
+                <input type="text" id="task-title" placeholder="Task Title" required>
+                <textarea id="task-desc" placeholder="Description"></textarea>
+                <input type="datetime-local" id="task-datetime">
+                <select id="task-priority">
+                    <option value="low">Low Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="high">High Priority</option>
+                </select>
+                <select id="task-status">
+                    <option value="not-started">Not Started</option>
+                    <option value="working">Working</option>
+                    <option value="completed">Completed</option>
+                </select>
+                <input type="text" id="task-tags" placeholder="Tags (comma separated)">
+                <select id="task-list">
+                    <option value="default">Default List</option>
+                </select>
+                <button type="submit">Add Task</button>
+            </form>
+        </div>
+        
+        <!-- Lists Section -->
+        <div class="lists">
+            <h2>Lists</h2>
+            <button id="add-list-btn">Add New List</button>
+            <div id="lists-container"></div>
+        </div>
+        
+        <!-- Tasks Section -->
+        <div class="tasks">
+            <h2>Tasks</h2>
+            <div id="tasks-container"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
